@@ -1,5 +1,5 @@
 // One Sentence of Programmer Horror — make.fun program/v1 entry (Node 22).
-// Tournament winner B (5-0), extra-mile variant shipped after H2H win.
+// Tournament winner B (5-0); extra-mile variant won H2H on recognisable dread ("still running in production") and ships.
 // Writes the line to $MAKEFUN_OUTPUT_DIR/entry.txt (fallback /output).
 
 import { mkdirSync, readFileSync, renameSync, writeFileSync } from "node:fs";
